@@ -1,130 +1,261 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
-  <title>Ashraf Mohamed Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ashraf Elseidy · Odoo Developer</title>
+  <meta name="description" content="Ashraf Elseidy, Odoo Developer at an official Odoo Partner. Odoo migration and version upgrades, custom modules, QWeb PDF reports, Odoo.sh and on-premise.">
+  <meta property="og:title" content="Ashraf Elseidy · Odoo Developer">
+  <meta property="og:description" content="Odoo migration and version upgrades, custom modules, PDF reports. Open to freelance and full-time roles.">
+  <meta property="og:image" content="assets/ashraf.png">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23714B67'/><text x='50%25' y='56%25' font-family='Arial' font-size='30' font-weight='700' fill='white' text-anchor='middle' dominant-baseline='middle'>AE</text></svg>">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Sidebar -->
-  <aside class="sidebar">
-    <div class="profile">
-      <h2>A_M</h2>
-      <p>Ashraf Mohamed ✅</p>
-    </div>
-    <nav>
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#resume">Resume</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+
+<header class="nav" id="top">
+  <div class="container nav-inner">
+    <a href="#home" class="logo"><span class="logo-mark">AE</span><span data-ar="أشرف الصعيدي">Ashraf Elseidy</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="links" id="navLinks">
+      <a href="#services" data-ar="الخدمات">Services</a>
+      <a href="#project" data-ar="المشروع">Project</a>
+      <a href="#experience" data-ar="الخبرة">Experience</a>
+      <a href="#posts" data-ar="مقالاتي">Posts</a>
+      <a href="#contact" data-ar="تواصل">Contact</a>
+      <button class="lang-btn" id="langBtn" aria-label="Switch language">عربي</button>
     </nav>
-  </aside>
-
-  <!-- Main Content -->
-  <main>
-<!-- Home -->
-<!-- Home -->
-<section id="home" class="home">
-  <div class="home-left">
-    <img src="ashraf_suit-removebg-preview.png" alt="Ashraf Mohamed" class="hero-img">
   </div>
-  <div class="home-right">
-    <h1 class="name">Ashraf Mohamed</h1>
-    <h2 class="title">Odoo Developer</h2>
-    <p class="tagline">Where Innovation Meets Experience</p>
-    <p class="desc">
-      I am an Odoo Developer specializing in backend development, report QWeb generation, and application customization.
-      Passionate about building maintainable, user-friendly business solutions.
-    </p>
-    <div class="cta-buttons">
-      <a href="#portfolio" class="cta-btn">View My Work</a>
-      <a href="#contact" class="cta-btn secondary">Get in Touch</a>
-    </div>
-  </div>
-</section>
+</header>
 
-    <!-- About Me -->
-    <section id="about">
-      <h2>About Me</h2>
-      <p>
-        I am Ashraf Mohamed, an Odoo Developer at Takamol for Information Systems based in Cairo, Egypt.
-        I specialize in backend development, report generation, and application customization in Odoo.
-        Skilled in Python, JavaScript, XML, HTML, and CSS, I am passionate about building maintainable,
-        user-friendly business solutions.
-      </p>
-    </section>
+<main>
 
-    <!-- Resume -->
-    <section id="resume">
-      <h2>Resume</h2>
-      <h3>Experience</h3>
-      <p>
-        <strong>Python Odoo Developer</strong> – Takamol for Information Systems  
-        Jun 2024 – Present (On-site, Egypt)  
-        - Developing PDF reports inside Odoo applications  
-        - Customizing screens and workflows  
-        - Working with JavaScript, Python, XML, HTML, CSS
-      </p>
-
-      <h3>Education</h3>
-      <p>
-        <strong>Al-Azhar University, Cairo</strong> – Faculty of Agriculture  
-        Bachelor’s Degree (2000 – 2004)  
-        Activities: Volleyball, Writing Stories
-      </p>
-    </section>
-    <section id="skills">
-      <h2>Skills</h2>
-      <div class="skills-grid">
-        <div class="skill">Python</div>
-        <div class="skill">Odoo</div>
-        <div class="skill">JavaScript</div>
-        <div class="skill">XML</div>
-        <div class="skill">HTML</div>
-        <div class="skill">CSS</div>
-        <div class="skill">Software Development</div>
-        <div class="skill">Report Customization</div>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow" data-ar="متاح لمشاريع العمل الحر والوظائف">Open to freelance &amp; full-time roles</p>
+        <h1 data-ar="أشرف الصعيدي">Ashraf Elseidy</h1>
+        <h2 class="role" data-ar="مطور Odoo · ترقية الإصدارات والتخصيص">Odoo Developer · Migration &amp; Customization</h2>
+        <p class="lead" data-ar="مطور Odoo في شركة تكامل لنظم المعلومات (شريك Odoo الرسمي) منذ يونيو 2024. أرقّي مشاريع Odoo بين الإصدارات بسرعة ودقة، وأطور موديولات مخصصة، وأصمم تقارير PDF احترافية، وأجهّز السيرفرات على Odoo.sh أو On-Premise.">
+          Odoo Developer at Takamol for Information Systems, an official Odoo Partner, since June 2024.
+          I upgrade Odoo projects across versions fast and safely, build custom modules, design professional
+          PDF reports, and set up Odoo.sh or on-premise servers.
+        </p>
+        <div class="cta">
+          <a href="#contact" class="btn primary" data-ar="اشتغل معايا">Hire me</a>
+          <a href="#project" class="btn ghost" data-ar="شوف شغلي">View my work</a>
+        </div>
+        <ul class="facts">
+          <li><strong>2.5+</strong><span data-ar="سنين خبرة في Odoo">years with Odoo</span></li>
+          <li><strong>BTCO</strong><span data-ar="شهادة Odoo Middle East">Odoo Middle East certified</span></li>
+          <li><strong>v15 – v19</strong><span data-ar="إصدارات اشتغلت عليها">versions worked on</span></li>
+        </ul>
       </div>
-    </section>
-
-    <!-- Portfolio -->
-    <section id="portfolio">
-      <h2>Portfolio</h2>
-      <p>Some of my work in Odoo development:</p>
-      <ul>
-        <li>Customized Odoo screens and workflows</li>
-        <li>Generated PDF reports integrated into applications</li>
-        <li>Designed user interfaces with HTML/CSS</li>
-      </ul>
-
-      <h3>Certificates</h3>
-      <p>
-        <strong>Backend Technical Consultant Onboarding (BTCO)</strong>  
-        Odoo Middle East – Completed on 19/02/2026
-      </p>
-      <img src="btco_certificate.png" alt="BTCO Certificate" class="certificate-img">
-    </section>
-
-    <!-- Contact -->
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>📧 Email: ashrfalsy58@gmail.com</p>
-      <p>📍 Location: Cairo – Nasr City</p>
-      <p>
-        🔗 LinkedIn: 
-        <a href="https://www.linkedin.com/in/developer-odoo-2272052b3" target="_blank">
-          linkedin.com/in/developer-odoo-2272052b3
-        </a>
-      </p>
-    </section>
-    <!-- Back to Home -->
-    <div class="back-home">
-      <a href="#home">⬆ Back to Home</a>
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <img src="assets/ashraf.png" alt="Ashraf Elseidy" width="380" height="700">
+        </div>
+        <div class="badge-float" data-ar="شريك Odoo الرسمي">Official Odoo Partner</div>
+      </div>
     </div>
-  </main>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="container">
+      <p class="kicker" data-ar="اللي أقدر أعمله لك">What I can do for you</p>
+      <h2 class="title" data-ar="الخدمات">Services</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="icon">⇪</div>
+          <h3 data-ar="ترقية Odoo بين الإصدارات">Odoo Migration &amp; Upgrades</h3>
+          <p data-ar="ترقية (أو إرجاع) المشروع بالكامل بين الإصدارات، بفهم عميق للتغييرات في إطار العمل بين كل إصدار وآخر، وفي وقت أقل بكتير من المعتاد.">Full project upgrades and downgrades across versions, built on deep knowledge of framework changes between releases, in a fraction of the usual time.</p>
+        </article>
+        <article class="card">
+          <div class="icon">⚙</div>
+          <h3 data-ar="تطوير وتخصيص الموديولات">Custom Module Development</h3>
+          <p data-ar="موديولات Backend مخصصة، وتعديل الشاشات وسير العمل لتناسب طريقة شغلك فعلاً.">Backend modules, screens and workflows tailored to the way your business actually works.</p>
+        </article>
+        <article class="card">
+          <div class="icon">▤</div>
+          <h3 data-ar="تقارير PDF احترافية (QWeb)">PDF Reports (QWeb)</h3>
+          <p data-ar="فواتير وعروض أسعار وأذون تسليم وتقارير داخلية بشكل احترافي، وبالعربي والإنجليزي.">Invoices, quotations, delivery slips and internal reports that look professional, in Arabic and English.</p>
+        </article>
+        <article class="card">
+          <div class="icon">☁</div>
+          <h3 data-ar="تجهيز السيرفرات">Server Setup</h3>
+          <p data-ar="بيئة تطوير أو تشغيل جاهزة على Odoo.sh أو On-Premise في أقل من ساعة.">Development or production environments on Odoo.sh or on-premise, ready in under an hour.</p>
+        </article>
+        <article class="card">
+          <div class="icon">⑂</div>
+          <h3 data-ar="تطوير متوازي بـ Git Worktrees">Parallel Development</h3>
+          <p data-ar="شغل على أكتر من مهمة في نفس المشروع في نفس الوقت من غير ما مهمة تعطّل التانية.">Several tasks on the same project at once with Git Worktrees, without blocking the main line.</p>
+        </article>
+        <article class="card">
+          <div class="icon">✦</div>
+          <h3 data-ar="تطوير بمساعدة الذكاء الاصطناعي">AI-Assisted Development</h3>
+          <p data-ar="أدوات ذكاء اصطناعي في الشغل اليومي لتسريع البرمجة واكتشاف الأخطاء والترقية.">AI tools in the daily workflow to speed up coding, debugging and migration work.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured project -->
+  <section class="section alt" id="project">
+    <div class="container">
+      <p class="kicker" data-ar="مشروع من تأليفي">My own product</p>
+      <h2 class="title" data-ar="موديول إدارة المطاعم لـ Odoo 18">Restaurant Management for Odoo 18</h2>
+      <div class="project">
+        <div class="project-text">
+          <p data-ar="موديول متكامل لإدارة المطعم من ورا الكاشير على Odoo 18 Community: الطاولات، والطلبات، والمطبخ، وتقسيم الحساب الحقيقي بفواتير ودفعات، وخصم المخزن، وطلبات الشراء التلقائية.">
+            A restaurant back-office module for Odoo 18 Community: tables, orders, kitchen flow, real bill
+            splitting with invoices and payments, automatic stock consumption and purchase requests.
+          </p>
+          <ul class="checks">
+            <li data-ar="صالة طاولات بحالة لحظية: متاحة، محجوزة، مشغولة، ومعاها المبلغ المفتوح">Live table floor: available, reserved or occupied, with the open amount per table</li>
+            <li data-ar="سير الطلب: مسودة ← المطبخ ← تم التقديم ← مدفوع، مع سجل كامل للتغييرات">Order flow: Draft → Kitchen → Served → Paid, with a full change history</li>
+            <li data-ar="فحص المخزن عند الإرسال للمطبخ: طلب شراء لكل مورد بالكمية الناقصة بس، من غير ما يوقف الخدمة">Stock check on "Send to Kitchen": one purchase request per vendor for missing goods only, without blocking service</li>
+            <li data-ar="تقسيم الحساب: فاتورة مرحّلة ومدفوعة لكل فرد، ومجموعها مساوي للحساب بالظبط">Split bill: a posted, paid invoice per guest that adds up exactly to the bill</li>
+            <li data-ar="فاتورة PDF بالعربي والإنجليزي بالضريبة والباركود">Bilingual PDF bill with taxes and barcode</li>
+            <li data-ar="صلاحيات للويتر والمدير: الويتر يشوف طلباته بس، ومش محتاج صلاحيات حسابات">Waiter and Manager roles: waiters see only their orders and need no accounting rights</li>
+          </ul>
+          <div class="chips">
+            <span>Python</span><span>Odoo ORM</span><span>XML Views</span><span>QWeb</span><span>PostgreSQL</span><span>Stock</span><span>Accounting</span><span>Purchase</span>
+          </div>
+          <div class="stats">
+            <div><strong>17</strong><span data-ar="اختبار أوتوماتيك ناجح">automated tests passing</span></div>
+            <div><strong>18.0</strong><span data-ar="Odoo Community">Odoo Community</span></div>
+            <div><strong>OPL-1</strong><span data-ar="منتج تجاري">commercial license</span></div>
+          </div>
+          <p class="note" data-ar="الكود غير منشور لأنه منتج تجاري. متاح عرض حي أو مراجعة للكود عند الطلب.">Source code is private because this is a commercial product. A live demo or code review is available on request.</p>
+          <a href="#contact" class="btn primary" data-ar="اطلب عرض حي">Request a demo</a>
+        </div>
+        <div class="gallery">
+          <figure class="shot big">
+            <img src="assets/restaurant-order.jpg" alt="Paid restaurant order with invoices, delivery and purchase smart buttons" loading="lazy">
+            <figcaption data-ar="طلب مدفوع: 3 فواتير، وتسليم، وطلب شراء">Paid order: 3 invoices, delivery and purchase request</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/restaurant-tables.jpg" alt="Restaurant table floor with colored status" loading="lazy">
+            <figcaption data-ar="صالة الطاولات بالألوان">Table floor with live status</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/restaurant-bill.jpg" alt="Bilingual PDF restaurant bill with barcode" loading="lazy">
+            <figcaption data-ar="فاتورة بالعربي والإنجليزي">Bilingual PDF bill</figcaption>
+          </figure>
+        </div>
+      </div>
+      <p class="more" data-ar="موديولات مفتوحة المصدر جاية قريب على &lt;a href=&quot;https://github.com/ashraf2113&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;GitHub&lt;/a&gt;.">More open-source Odoo modules are coming soon on <a href="https://github.com/ashraf2113" target="_blank" rel="noopener">GitHub</a>.</p>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section" id="experience">
+    <div class="container">
+      <p class="kicker" data-ar="مسيرتي">Career</p>
+      <h2 class="title" data-ar="الخبرة والشهادات">Experience &amp; Credentials</h2>
+      <div class="exp-grid">
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-date" data-ar="يونيو 2024 – حتى الآن">Jun 2024 – Present</div>
+            <h3 data-ar="مطور Odoo">Odoo Developer</h3>
+            <p class="tl-org" data-ar="تكامل لنظم المعلومات · شريك Odoo الرسمي · القاهرة">Takamol for Information Systems · Official Odoo Partner · Cairo</p>
+            <ul>
+              <li data-ar="ترقية وإرجاع مشاريع Odoo كاملة بين إصدارات متعددة في وقت أقل بكتير، بفهم عميق للفروق بين الإصدارات ومساعدة أدوات الذكاء الاصطناعي.">Full Odoo project upgrades and downgrades across multiple versions in significantly reduced timeframes, combining framework-diff knowledge with AI-assisted migration.</li>
+              <li data-ar="تقارير PDF مخصصة وتعديلات شاشات لتطبيقات أعمال باستخدام Python وXML وJavaScript وHTML وCSS.">Custom PDF reports and screen customizations for business applications with Python, XML, JavaScript, HTML and CSS.</li>
+              <li data-ar="تجهيز بيئات تطوير وتشغيل من الصفر في أقل من ساعة لتسريع الاختبار وتتبع الأخطاء.">Local and production-ready environments set up from scratch in under an hour for fast testing and debugging.</li>
+              <li data-ar="إدارة أكتر من مهمة في نفس المشروع في نفس الوقت باستخدام Git Worktrees.">Several concurrent tasks on the same project managed with Git Worktrees.</li>
+              <li data-ar="دمج أدوات الذكاء الاصطناعي في الشغل اليومي على Odoo.sh وOn-Premise.">AI tools integrated into daily work across Odoo.sh and on-premise deployments.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="creds">
+          <div class="cred">
+            <h3 data-ar="الشهادات">Certification</h3>
+            <p><strong>Backend Technical Consultant Onboarding (BTCO)</strong><br>
+              <span data-ar="Odoo Middle East · فبراير 2026">Odoo Middle East · Feb 2026</span></p>
+            <a href="assets/btco-certificate.png" target="_blank" class="cert-link">
+              <img src="assets/btco-certificate.png" alt="BTCO certificate" loading="lazy">
+            </a>
+          </div>
+          <div class="cred">
+            <h3 data-ar="التعليم">Education</h3>
+            <p data-ar="بكالوريوس · كلية الزراعة، جامعة الأزهر، القاهرة">Bachelor's degree · Faculty of Agriculture, Al-Azhar University, Cairo</p>
+          </div>
+          <div class="cred">
+            <h3 data-ar="اللغات">Languages</h3>
+            <p data-ar="العربية (لغة أم) · الإنجليزية (احترافية)">Arabic (native) · English (professional)</p>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub" data-ar="الأدوات والتقنيات">Tech stack</h3>
+      <div class="chips big">
+        <span>Odoo 15 – 19</span><span>Python</span><span>PostgreSQL</span><span>XML</span><span>QWeb</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Git</span><span>Odoo.sh</span><span>REST APIs</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Posts -->
+  <section class="section alt" id="posts">
+    <div class="container">
+      <p class="kicker" data-ar="بشارك اللي بتعلمه">Knowledge sharing</p>
+      <h2 class="title" data-ar="من مقالاتي على لينكد إن">From my LinkedIn posts</h2>
+      <div class="cards posts">
+        <a class="card post" href="https://www.linkedin.com/in/ashrafelseidy/recent-activity/all/" target="_blank" rel="noopener">
+          <span class="tag" data-ar="الأكثر قراءة · +1,100 مشاهدة">Most read · 1,100+ views</span>
+          <h3 data-ar="ليه حقل related من غير store بيبوّظ الـ Group By؟">Why a non-stored related field breaks Group By</h3>
+          <p data-ar="مشكلة حقيقية في تقرير مخازن، وليه Group By بيتحول لاستعلام SQL محتاج عمود فعلي، والحل بـ store=True.">A real stock-report issue: why Group By becomes a SQL query that needs a real column, and the store=True fix.</p>
+        </a>
+        <a class="card post" href="https://www.linkedin.com/in/ashrafelseidy/recent-activity/all/" target="_blank" rel="noopener">
+          <span class="tag" data-ar="الترقية والتحديث">Upgrades</span>
+          <h3 data-ar="ليه الأخطاء بتظهر في الواجهة والتحديث من الترمينال بيعدّي؟">Why errors show in the web UI when the CLI update passes</h3>
+          <p data-ar="الفرق بين RPC والـ CLI، ومستويات اللوج، وإعادة الحساب، وإزاي تراقب اللوج صح.">RPC vs CLI, log levels, recomputation and the registry, and how to watch the logs properly.</p>
+        </a>
+        <a class="card post" href="https://www.linkedin.com/in/ashrafelseidy/recent-activity/all/" target="_blank" rel="noopener">
+          <span class="tag" data-ar="أساسيات Odoo">Odoo basics</span>
+          <h3 data-ar="الـ Prefix والـ Suffix في التسلسلات">Prefix vs suffix in Odoo sequences</h3>
+          <p data-ar="إزاي تبني أرقام مستندات واضحة بالمتغيرات الديناميكية زي السنة والشهر وكود الشركة.">Building clear document numbers with dynamic variables such as year, month and company code.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <p class="kicker" data-ar="يلا نشتغل">Let's work together</p>
+      <h2 class="title" data-ar="تواصل معايا">Get in touch</h2>
+      <p class="lead center" data-ar="عندك مشروع Odoo، أو ترقية، أو وظيفة؟ ابعتلي بأي طريقة تناسبك.">Have an Odoo project, an upgrade or a role in mind? Reach out any way you like.</p>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:ashrfalsy58@gmail.com">
+          <span class="c-icon">✉</span><span class="c-label" data-ar="الإيميل">Email</span><span class="c-value">ashrfalsy58@gmail.com</span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/ashrafelseidy/" target="_blank" rel="noopener">
+          <span class="c-icon">in</span><span class="c-label" data-ar="لينكد إن (الرسائل مفتوحة)">LinkedIn (open messages)</span><span class="c-value">/in/ashrafelseidy</span>
+        </a>
+        <a class="contact-card" href="https://t.me/ashrafelseidy" target="_blank" rel="noopener">
+          <span class="c-icon">➤</span><span class="c-label" data-ar="تليجرام">Telegram</span><span class="c-value">@ashrafelseidy</span>
+        </a>
+        <a class="contact-card" href="https://github.com/ashraf2113" target="_blank" rel="noopener">
+          <span class="c-icon">⌥</span><span class="c-label">GitHub</span><span class="c-value">ashraf2113</span>
+        </a>
+      </div>
+      <p class="location" data-ar="القاهرة، مصر · متاح للعمل عن بعد">Cairo, Egypt · Available for remote work</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p data-ar="مشاريع العملاء والشركة سرية ومش منشورة هنا.">Client and company projects are confidential and not published here.</p>
+    <p>© 2026 <span data-ar="أشرف الصعيدي">Ashraf Elseidy</span> · <a href="#top" data-ar="لأعلى ↑">Back to top ↑</a></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
