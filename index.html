@@ -107,7 +107,12 @@
   <section class="section alt" id="project">
     <div class="container">
       <p class="kicker" data-ar="مشروع من تأليفي">My own product</p>
-      <h2 class="title" data-ar="موديول إدارة المطاعم لـ Odoo 18">Restaurant Management for Odoo 18</h2>
+      <h2 class="title with-badge" data-ar="موديول إدارة المطاعم لـ Odoo 18">Restaurant Management for Odoo 18</h2>
+      <div class="store-banner">
+        <span class="store-badge" data-ar="قريباً للبيع على متجر Odoo">Coming soon to the Odoo Apps Store</span>
+        <span class="store-text" data-ar="منتج تجاري برخصة OPL-1. تقدر تحجز نسخة أو تطلب تنصيبه وتخصيصه لمطعمك من دلوقتي.">A commercial OPL-1 product. You can pre-order a copy, or ask for installation and customization for your restaurant today.</span>
+        <a href="#contact" class="btn small" data-ar="احجز نسختك">Pre-order</a>
+      </div>
       <div class="project">
         <div class="project-text">
           <p data-ar="موديول متكامل لإدارة المطعم من ورا الكاشير على Odoo 18 Community: الطاولات، والطلبات، والمطبخ، وتقسيم الحساب الحقيقي بفواتير ودفعات، وخصم المخزن، وطلبات الشراء التلقائية.">
@@ -148,6 +153,110 @@
           </figure>
         </div>
       </div>
+      <!-- Module files: manifest + README -->
+      <div class="files">
+        <h3 class="sub" data-ar="من جوة الموديول">Inside the module</h3>
+        <div class="code-window">
+          <div class="cw-bar">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <div class="cw-tabs" role="tablist">
+              <button class="cw-tab active" role="tab" aria-selected="true" data-tab="manifest">__manifest__.py</button>
+              <button class="cw-tab" role="tab" aria-selected="false" data-tab="readme">README.md</button>
+            </div>
+            <span class="cw-path">ashraf_restaurant/</span>
+          </div>
+
+          <div class="cw-pane active" id="pane-manifest" role="tabpanel">
+<pre class="code"><code><span class="p">{</span>
+    <span class="k">'name'</span>: <span class="s">'Ashraf Restaurant Management'</span>,
+    <span class="k">'version'</span>: <span class="s">'18.0.2.0.0'</span>,
+    <span class="k">'author'</span>: <span class="s">'Ashraf Elseidy'</span>,
+    <span class="k">'website'</span>: <span class="s">'https://github.com/ashraf2113'</span>,
+    <span class="k">'category'</span>: <span class="s">'Industries/Restaurant'</span>,
+    <span class="k">'license'</span>: <span class="s">'OPL-1'</span>,
+    <span class="k">'summary'</span>: <span class="s">'Restaurant tables, orders, kitchen flow, real bill splitting with '</span>
+               <span class="s">'invoices and payments, automatic stock moves and purchase requests.'</span>,
+    <span class="k">'description'</span>: <span class="s">"""
+Restaurant Management for Odoo 18 Community
+===========================================
+- Table management with live status (Available, Reserved, Occupied).
+- Order workflow: Draft, In Kitchen, Served, Paid, Cancelled, with chatter tracking.
+- Shortage check when an order is sent to the kitchen: missing goods are grouped
+  by vendor into draft purchase requests (RFQs), without blocking service.
+- Split Bill wizard: one invoice per person (or a single invoice), posted and paid
+  in the chosen cash or bank journal.
+- Stock is consumed automatically through a validated delivery for every paid order.
+- Bilingual (Arabic / English) PDF bill with barcode.
+- Waiter and Manager access groups; waiters see their own orders only.
+    """</span>,
+    <span class="k">'depends'</span>: [<span class="s">'mail'</span>, <span class="s">'stock'</span>, <span class="s">'account'</span>, <span class="s">'purchase'</span>],
+    <span class="k">'data'</span>: [
+        <span class="s">'security/restaurant_security.xml'</span>,
+        <span class="s">'security/ir.model.access.csv'</span>,
+        <span class="s">'data/ir_sequence_data.xml'</span>,
+        <span class="s">'data/res_partner_data.xml'</span>,
+        <span class="s">'wizard/ashraf_split_bill_wizard.xml'</span>,
+        <span class="s">'reports/report_order_bill_template.xml'</span>,
+        <span class="s">'reports/report_actions.xml'</span>,
+        <span class="s">'views/menue.xml'</span>,
+        <span class="s">'views/product_template.xml'</span>,
+        <span class="s">'views/ashraf_restaurant_table.xml'</span>,
+        <span class="s">'views/ashraf_restaurant_order.xml'</span>,
+        <span class="s">'views/ashraf_restaurant_history.xml'</span>,
+    ],
+    <span class="k">'installable'</span>: <span class="b">True</span>,
+    <span class="k">'application'</span>: <span class="b">True</span>,
+<span class="p">}</span></code></pre>
+          </div>
+
+          <div class="cw-pane md" id="pane-readme" role="tabpanel" hidden>
+            <h1>Ashraf Restaurant Management <small>(Odoo 18 Community)</small></h1>
+            <p>A restaurant back-office module for <strong>Odoo 18 Community</strong>: tables, orders, kitchen flow,
+              real bill splitting, automatic stock consumption and purchase requests, all inside standard Odoo.</p>
+            <h2>Features</h2>
+            <ul>
+              <li><strong>Tables:</strong> floor view with live status (Available, Reserved, Occupied), capacity, and the open amount per table.</li>
+              <li><strong>Orders:</strong> Draft → In Kitchen → Served → Paid (or Cancelled), with chatter, activities and a full change history.</li>
+              <li><strong>Taxes:</strong> each line takes the dish's sales taxes, and the order shows untaxed, tax and total amounts.</li>
+              <li><strong>Stock shortage check:</strong> when an order goes to the kitchen, missing goods are grouped by vendor into draft purchase requests (RFQs). Service is never blocked, and requests are never duplicated.</li>
+              <li><strong>Pay / Split Bill:</strong> split equally between any number of guests. Each guest gets a posted, paid invoice in the cash or bank journal you pick. Quantities are split so that the invoices add up exactly to the bill.</li>
+              <li><strong>Inventory:</strong> every paid order creates a validated delivery, so stock always reflects what was served.</li>
+              <li><strong>Bilingual PDF bill</strong> (Arabic / English) with the company logo and an order barcode.</li>
+              <li><strong>Security:</strong> Waiter and Manager groups. Waiters only see their own orders and never need accounting or inventory rights; managers see everything and manage tables and menu items.</li>
+              <li><strong>Reporting:</strong> kanban, list, pivot and graph views, plus an order history.</li>
+            </ul>
+            <h2>Requirements</h2>
+            <ul>
+              <li>Odoo 18.0 <strong>Community</strong> or Enterprise</li>
+              <li>Depends only on Community modules: <code>mail</code>, <code>stock</code>, <code>account</code>, <code>purchase</code></li>
+            </ul>
+            <h2>Installation</h2>
+            <ol>
+              <li>Copy the <code>ashraf_restaurant</code> folder into your addons path.</li>
+              <li>Restart Odoo and update the apps list.</li>
+              <li>Install <strong>Ashraf Restaurant Management</strong>.</li>
+              <li>Give your staff the <em>Restaurant Management / Waiter</em> or <em>Manager</em> access right.</li>
+            </ol>
+            <h2>Usage</h2>
+            <ol>
+              <li><strong>Configuration → Menu Items:</strong> create dishes and drinks (set a vendor on storable items to enable purchase requests).</li>
+              <li><strong>Tables:</strong> create your tables, then click <strong>New Order</strong> on a table.</li>
+              <li>Add items and click <strong>Send to Kitchen</strong>, then <strong>Serve Order</strong>.</li>
+              <li>Click <strong>Pay / Split Bill</strong>, choose the number of guests and the payment method, and confirm.</li>
+            </ol>
+            <h2>Tests</h2>
+            <p>The module ships with automated tests covering the workflow, amounts, stock, purchase requests, bill splitting, payments and access rights:</p>
+            <pre class="code small"><code>odoo-bin -d test_db -i ashraf_restaurant --test-enable --test-tags /ashraf_restaurant --stop-after-init</code></pre>
+            <h2>License &amp; availability</h2>
+            <p>Odoo Proprietary License v1.0 (OPL-1). Copying, redistributing or reselling this module is not allowed without the author's written permission.
+              <strong>The module will be available for purchase on the Odoo Apps Store.</strong> For early access, a demo or installation, <a href="#contact">contact the author</a>.</p>
+            <h2>Author</h2>
+            <p><strong>Ashraf Elseidy</strong>, Odoo Developer</p>
+          </div>
+        </div>
+        <p class="files-note" data-ar="ده المانيفست والـ README الحقيقيين للموديول. باقي الكود مقفول لأنه منتج للبيع.">These are the module's real manifest and README. The rest of the source code stays private because the module is for sale.</p>
+      </div>
+
       <p class="more" data-ar="موديولات مفتوحة المصدر جاية قريب على &lt;a href=&quot;https://github.com/ashraf2113&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;GitHub&lt;/a&gt;.">More open-source Odoo modules are coming soon on <a href="https://github.com/ashraf2113" target="_blank" rel="noopener">GitHub</a>.</p>
     </div>
   </section>

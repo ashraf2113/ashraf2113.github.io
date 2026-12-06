@@ -52,3 +52,18 @@
   box.addEventListener('click', () => box.classList.remove('open'));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') box.classList.remove('open'); });
 })();
+
+// Module file tabs (manifest / README)
+(function () {
+  const tabs = document.querySelectorAll('.cw-tab');
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.classList.toggle('active', on);
+        t.setAttribute('aria-selected', String(on));
+        document.getElementById('pane-' + t.dataset.tab).hidden = !on;
+      });
+    });
+  });
+})();
