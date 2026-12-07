@@ -15,7 +15,7 @@ and BTCO certified (Odoo Middle East).
 
 - **Services:** Odoo migration and version upgrades, custom modules, QWeb PDF reports, Odoo.sh and on-premise setup.
 - **Featured product:** Restaurant Management for Odoo 18 Community, with its manifest, README and screenshots.
-  The module is commercial (OPL-1) and coming soon to the Odoo Apps Store.
+  The module is commercial (OPL-1) and available on the [Odoo Apps Store](https://apps.odoo.com/apps/modules/18.0/ashraf_restaurant).
 - **Experience, certification, LinkedIn posts and contact details.**
 - **English and Arabic** with a one-click switch (full right-to-left layout).
 
