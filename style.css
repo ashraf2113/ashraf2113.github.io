@@ -204,3 +204,6 @@ html[dir="rtl"] .note { border-radius: 10px 0 0 10px; }
   .md { padding: 20px 18px; }
   .cw-pane { max-height: 480px; }
 }
+
+/* Image at the top of a card */
+.card .shot { margin: -10px -10px 16px; box-shadow: none; }
