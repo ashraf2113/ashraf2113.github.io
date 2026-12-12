@@ -176,8 +176,8 @@
       </div>
       <div class="project">
         <div class="project-text">
-          <p data-ar="موديول متكامل لإدارة المطعم من ورا الكاشير على Odoo 18 Community: الطاولات، والطلبات، والمطبخ، وتقسيم الحساب الحقيقي بفواتير ودفعات، وخصم المخزن، وطلبات الشراء التلقائية. ومنشور على متجر Odoo لإصدارات 18 و19 و20، وكل اختباراته شغّالة على التلاتة.">
-            A restaurant back-office module for Odoo 18 Community: tables, orders, kitchen flow, real bill
+          <p data-ar="موديول أوتوماتيك بالكامل لإدارة المطعم من ورا الكاشير على Odoo Community: الطاولات، والطلبات، والمطبخ، وتقسيم الحساب الحقيقي بفواتير ودفعات، وخصم المخزن، وطلبات الشراء التلقائية. ومنشور على متجر Odoo لإصدارات 18 و19 و20، وكل اختباراته شغّالة على التلاتة.">
+            A fully automated restaurant back-office module for Odoo Community: tables, orders, kitchen flow, real bill
             splitting with invoices and payments, automatic stock consumption and purchase requests.
             Published on the Odoo Apps Store for Odoo 18, 19 and 20, with every test passing on all three.
           </p>
@@ -215,6 +215,14 @@
           </figure>
         </div>
       </div>
+      <!-- Full automation -->
+      <div class="files">
+        <h3 class="sub" data-ar="أوتوميشن كامل: من الطلب للمخزن للمشتريات للفاتورة">Full automation: order → stock → purchase → invoice</h3>
+        <p data-ar="الويتر يدوس مرة، والدفع مرة، والباقي بيحصل لوحده: لو صنف ناقص بيتعمل طلب شراء للمورد، ولما الزبون يدفع المخزن بيتخصم والفاتورة بتترحّل والدفع بيتسجّل.">Two clicks by staff, the rest happens by itself: missing stock becomes a purchase request per vendor, and on payment the stock is deducted, the invoice is posted and the payment is registered.</p>
+        <figure class="shot big">
+          <img src="assets/restaurant-automation.jpg" alt="Full automation flow: send to kitchen, stock check and purchase request, payment, stock deducted and invoice posted" loading="lazy">
+        </figure>
+      </div>
       <!-- Module files: manifest + README -->
       <div class="files">
         <h3 class="sub" data-ar="من جوة الموديول">Inside the module</h3>
@@ -238,8 +246,9 @@
     <span class="k">'license'</span>: <span class="s">'OPL-1'</span>,
     <span class="k">'price'</span>: <span class="b">79.0</span>,
     <span class="k">'currency'</span>: <span class="s">'USD'</span>,
-    <span class="k">'summary'</span>: <span class="s">'Restaurant tables, orders, kitchen flow, real bill splitting with '</span>
-               <span class="s">'invoices and payments, automatic stock moves and purchase requests.'</span>,
+    <span class="k">'summary'</span>: <span class="s">'Fully automated restaurant flow: order to kitchen, automatic purchase '</span>
+               <span class="s">'requests on stock shortage, and on payment the stock is deducted, the '</span>
+               <span class="s">'invoice posted and the payment registered. Tables, real bill splitting.'</span>,
     <span class="k">'description'</span>: <span class="s">"""
 Restaurant Management for Odoo 18 Community
 ===========================================
