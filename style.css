@@ -207,3 +207,6 @@ html[dir="rtl"] .note { border-radius: 10px 0 0 10px; }
 
 /* Image at the top of a card */
 .card .shot { margin: -10px -10px 16px; box-shadow: none; }
+
+.store-links { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.store-links-label { font-weight: 600; font-size: 14px; color: var(--ink, #333); margin-inline-end: 2px; }
