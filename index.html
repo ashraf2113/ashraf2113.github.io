@@ -59,9 +59,10 @@
         "en"
       ],
       "sameAs": [
-        "https://www.linkedin.com/in/ashrafelseidy/",
+        "https://apps.odoo.com/apps/modules/18.0/ashraf_bilingual_invoice",
+        "https://apps.odoo.com/apps/modules/18.0/ashraf_restaurant",
         "https://github.com/ashraf2113",
-        "https://apps.odoo.com/apps/modules/18.0/ashraf_restaurant"
+        "https://www.linkedin.com/in/ashrafelseidy/"
       ],
       "hasCredential": {
         "@type": "EducationalOccupationalCredential",
@@ -72,9 +73,14 @@
         }
       },
       "@id": "https://ashraf2113.github.io/#person",
-      "owns": {
-        "@id": "https://ashraf2113.github.io/#restaurant"
-      }
+      "owns": [
+        {
+          "@id": "https://ashraf2113.github.io/#restaurant"
+        },
+        {
+          "@id": "https://ashraf2113.github.io/#invoice"
+        }
+      ]
     },
     {
       "@type": "WebSite",
@@ -113,6 +119,32 @@
         "price": "79.00",
         "priceCurrency": "USD",
         "url": "https://apps.odoo.com/apps/modules/18.0/ashraf_restaurant",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ashraf2113.github.io/#invoice",
+      "name": "Bilingual Invoice (Arabic / English)",
+      "description": "Odoo module for Odoo 18, 19 and 20: one invoice and credit note PDF with Arabic and English side by side, correct document titles, amount in words in both languages, tax breakdown and a QR code.",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Odoo module",
+      "operatingSystem": "Odoo 18, Odoo 19, Odoo 20",
+      "url": "https://apps.odoo.com/apps/modules/18.0/ashraf_bilingual_invoice",
+      "sameAs": [
+        "https://apps.odoo.com/apps/modules/18.0/ashraf_bilingual_invoice",
+        "https://apps.odoo.com/apps/modules/19.0/ashraf_bilingual_invoice",
+        "https://apps.odoo.com/apps/modules/20.0/ashraf_bilingual_invoice"
+      ],
+      "image": "https://ashraf2113.github.io/assets/bilingual-invoice.jpg",
+      "author": {
+        "@id": "https://ashraf2113.github.io/#person"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "25.00",
+        "priceCurrency": "USD",
+        "url": "https://apps.odoo.com/apps/modules/18.0/ashraf_bilingual_invoice",
         "availability": "https://schema.org/InStock"
       }
     }
@@ -397,8 +429,9 @@ Restaurant Management for Odoo 18 Community
             <img src="assets/bilingual-invoice.jpg" alt="Default Odoo invoice next to the bilingual Arabic and English invoice" loading="lazy">
           </figure>
           <span class="tag" data-ar="تقارير PDF">PDF reports</span>
-          <h3 data-ar="فاتورة بالعربي والإنجليزي لـ Odoo 19 و20">Bilingual invoice for Odoo 19 and 20</h3>
+          <h3 data-ar="فاتورة بالعربي والإنجليزي لـ Odoo 18 و19 و20">Bilingual invoice for Odoo 18, 19 and 20</h3>
           <p data-ar="فاتورة واحدة بالعربي والإنجليزي، فيها العنوان الصح لكل مستند، والمبلغ بالحروف باللغتين بمحوّل عربي خاص، وتفصيل الضرائب، وكود QR. ومعاها اختبارات آلية.">One invoice in Arabic and English: the right title per document, the amount in words in both languages with a custom Arabic converter, tax breakdown and a QR code. Covered by automated tests.</p>
+          <a href="https://apps.odoo.com/apps/modules/18.0/ashraf_bilingual_invoice" target="_blank" rel="noopener" class="btn small" data-ar="متاح على متجر Odoo">On the Odoo Apps Store</a>
         </div>
       </div>
 
