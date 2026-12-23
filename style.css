@@ -46,6 +46,13 @@ a { color: var(--brand); }
 /* Hero */
 .hero { background: linear-gradient(180deg, var(--brand-soft) 0%, #fff 100%); padding: 56px 0 24px; overflow: hidden; }
 .hero-inner { display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px; align-items: center; }
+.cert-badge { display: flex; align-items: center; gap: 12px; width: fit-content; max-width: 100%; margin: 0 0 14px; padding: 8px 16px 8px 8px; background: #fff; border: 2px solid var(--brand); border-radius: 14px; box-shadow: var(--shadow); color: var(--ink); text-decoration: none; transition: transform .15s; }
+.cert-badge:hover { transform: translateY(-2px); }
+.cert-badge img { width: 64px; height: auto; border-radius: 6px; border: 1px solid var(--line); flex: none; }
+.cert-badge strong { display: block; color: var(--brand); font-size: 16px; }
+.cert-badge strong::before { content: "🎓 "; }
+.cert-badge small { display: block; color: var(--muted); font-size: 13px; }
+html[dir="rtl"] .cert-badge { padding: 8px 8px 8px 16px; }
 .eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 14px; padding: 6px 14px; background: #fff; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; color: var(--muted); }
 .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #22a06b; box-shadow: 0 0 0 4px rgba(34, 160, 107, .15); }
 .hero h1 { font-size: clamp(38px, 5.5vw, 60px); line-height: 1.1; margin: 0 0 10px; letter-spacing: -0.5px; }
